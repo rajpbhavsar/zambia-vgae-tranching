@@ -9,3 +9,7 @@ geopandas==1.1.3
 shapely==2.1.2
 pyproj==3.7.2
 pyogrio==0.12.1
+# Required for Figure 2's Zambia boundary outline (src/figures/fig02_technology_map.py).
+# Exact release reproduction fails rather than silently omitting the boundary
+# if this is missing -- see REPRODUCIBILITY.md.
+cartopy==0.25.0

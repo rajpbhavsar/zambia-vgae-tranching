@@ -77,7 +77,14 @@ def pick_column(df: pd.DataFrame, candidates: list[str]) -> str:
     )
 
 
-def plot_zambia_boundary(ax) -> None:
+def plot_zambia_boundary(ax, strict: bool = False) -> None:
+    """Draw the Zambia country-boundary outline on top of the technology
+    scatter. In exact release reproduction (strict=True, i.e. RELEASE_MODE),
+    Cartopy/GeoPandas and successful boundary rendering are mandatory: any
+    failure raises instead of being silently skipped, so exact reproduction
+    cannot succeed with a missing boundary. Outside release mode (direct,
+    exploratory use), a missing optional dependency degrades gracefully with
+    a printed notice, unchanged from prior behaviour."""
     try:
         import geopandas as gpd
         import cartopy.io.shapereader as shpreader
@@ -89,9 +96,16 @@ def plot_zambia_boundary(ax) -> None:
         )
         world = gpd.read_file(shp_path)
         zambia = world[world["ADMIN"].str.lower() == "zambia"]
-        if len(zambia) > 0:
-            zambia.boundary.plot(ax=ax, color="black", linewidth=0.8, zorder=5)
+        if len(zambia) == 0:
+            raise RuntimeError("Zambia not found in the Natural Earth admin_0_countries dataset")
+        zambia.boundary.plot(ax=ax, color="black", linewidth=0.8, zorder=5)
     except Exception as exc:
+        if strict:
+            raise RuntimeError(
+                "Zambia boundary rendering failed during exact release reproduction "
+                "(ZAMBIA_TRANCHING_FIGURES_DIR is set). The release must not silently "
+                f"omit the Zambia boundary from Figure 2. Underlying error: {exc}"
+            ) from exc
         print(f"Boundary plotting skipped: {exc}")
 
 
@@ -137,7 +151,7 @@ def main() -> None:
             zorder=3,
         )
 
-    plot_zambia_boundary(ax)
+    plot_zambia_boundary(ax, strict=RELEASE_MODE)
 
     ax.set_xlabel("Longitude")
     ax.set_ylabel("Latitude")

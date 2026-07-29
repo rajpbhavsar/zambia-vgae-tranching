@@ -1,8 +1,11 @@
+import hashlib
 import py_compile
 import re
 import subprocess
 import sys
 from pathlib import Path
+
+import pytest
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -40,11 +43,33 @@ def test_verify_checksums_cli_runs_from_repo_root():
     assert result.returncode == 0, result.stdout + result.stderr
 
 
-def test_exact_reproduction_runs_end_to_end():
+def test_cartopy_importable():
+    """Cartopy is a mandatory dependency in the exact-reproduction
+    environment (requirements.txt), required for Figure 2's Zambia boundary
+    outline. Exact reproduction must not silently omit the boundary if it is
+    missing -- see test_figure2_boundary_renders_without_skip_message."""
+    import cartopy  # noqa: F401
+
+
+@pytest.fixture(scope="module")
+def reproduction_run():
+    """Runs scripts/reproduce_paper_results.py exactly once and shares the
+    result across every test in this module that needs it, rather than each
+    re-running the full ~10-figure subprocess pipeline independently."""
+    reference = REPO_ROOT / "results" / "figures" / "paper" / "fig02_technology_map.pdf"
+    reference_hash_before = hashlib.sha256(reference.read_bytes()).hexdigest()
+
     result = subprocess.run(
         [sys.executable, "scripts/reproduce_paper_results.py"],
         cwd=REPO_ROOT, capture_output=True, text=True, timeout=600,
     )
+
+    reference_hash_after = hashlib.sha256(reference.read_bytes()).hexdigest()
+    return result, reference_hash_before, reference_hash_after
+
+
+def test_exact_reproduction_runs_end_to_end(reproduction_run):
+    result, reference_hash_before, reference_hash_after = reproduction_run
     assert result.returncode == 0, result.stdout + result.stderr
 
     fig_dir = REPO_ROOT / "results" / "reproduced" / "figures"
@@ -52,6 +77,30 @@ def test_exact_reproduction_runs_end_to_end():
     assert len(pdfs) == 10, f"Expected exactly 10 canonical regenerated PDFs, found {len(pdfs)}: {pdfs}"
     for pdf in fig_dir.glob("*.pdf"):
         assert pdf.stat().st_size > 0, f"Empty regenerated figure: {pdf}"
+
+    assert reference_hash_after == reference_hash_before, (
+        "Frozen reference results/figures/paper/fig02_technology_map.pdf was modified by reproduction"
+    )
+
+
+def test_figure2_boundary_renders_without_skip_message(reproduction_run):
+    """Exact reproduction (scripts/reproduce_paper_results.py, which sets
+    ZAMBIA_TRANCHING_FIGURES_DIR) must render the Zambia boundary on Figure 2
+    and must not silently degrade: cartopy/boundary-rendering failures raise
+    instead of printing 'Boundary plotting skipped' (see
+    src/figures/fig02_technology_map.py, plot_zambia_boundary)."""
+    result, _, _ = reproduction_run
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert "Boundary plotting skipped" not in result.stdout + result.stderr, (
+        "Figure 2 boundary rendering was silently skipped during exact release reproduction"
+    )
+
+
+def test_figure2_creates_only_canonical_output():
+    fig_dir = REPO_ROOT / "results" / "reproduced" / "figures"
+    pdfs = sorted(p.name for p in fig_dir.glob("fig02_technology_map.*") if p.suffix in (".pdf", ".png"))
+    assert set(pdfs) <= {"fig02_technology_map.pdf", "fig02_technology_map.png"}
+    assert "fig02_technology_map.pdf" in pdfs, "Canonical fig02_technology_map.pdf was not produced"
 
 
 def test_no_figure2_alias_output_under_reproduced():
