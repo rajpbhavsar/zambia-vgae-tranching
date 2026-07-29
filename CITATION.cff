@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "zambia-vgae-tranching: settlement-scale graph-based spatial aggregation for Zambia electrification planning"
+type: software
+authors:
+  - family-names: Bhavsar
+    given-names: Raj P.
+version: 1.0.0
+repository-code: "https://github.com/rajpbhavsar/zambia-vgae-tranching"

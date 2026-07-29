@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.venv/
+venv/
+env/
+
+results/reproduced/figures/*
+results/reproduced/tables/*
+results/reproduced/validation/*
+
+!results/reproduced/README.md

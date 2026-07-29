@@ -1,0 +1,14 @@
+# Optional, heavier dependencies needed only to inspect or rerun the VGAE
+# training code (src/vgae_baseline.py) and the k-means/feature-preparation
+# baseline scripts (src/heuristic_baseline.py, src/prepare_vgae_input.py).
+#
+# NOT required for exact paper reproduction (scripts/reproduce_paper_results.py
+# consumes the already-frozen, released VGAE embeddings and tranche
+# assignments -- see REPRODUCIBILITY.md). NOT part of the candidate
+# acceptance tests in tests/. Exact retraining equivalence to the released
+# embeddings and assignments is not guaranteed by this repository -- see
+# REPRODUCIBILITY.md, "Why the VGAE is not retrained".
+-r requirements.txt
+scikit-learn==1.8.0
+torch==2.11.0
+torch-geometric==2.7.0
