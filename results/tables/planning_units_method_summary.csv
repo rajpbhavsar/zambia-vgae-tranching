@@ -1,0 +1,4 @@
+method,n_tranches,n_connected_planning_units,weighted_mean_dominant_technology_share,weighted_mean_technology_entropy,n_grid_favourable_units,n_offgrid_solar_favourable_units,n_mini_grid_candidate_units,n_mixed_transition_units,total_new_connections,weighted_mean_lcoe
+costbin,8,4558,0.9952583395060821,0.00869178775689071,2146,1496,914,2,3267380.48037229,0.08600537406040443
+kmeans,8,6270,0.9514009362402273,0.07392516256473516,3614,1461,1096,99,3267380.48037229,0.08600537406040441
+vgae,8,1030,0.9285875502229438,0.14502307929615452,638,149,186,57,3267380.48037229,0.08600537406040443

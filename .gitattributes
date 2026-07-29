@@ -1,0 +1,22 @@
+* text=auto eol=lf
+
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.cff text eol=lf
+*.json text eol=lf
+
+checksums/*.csv text eol=lf
+
+data/processed/** -text
+results/tables/** -text
+results/figures/paper/** -text
+data/external/natural_earth/** -text
+
+*.pdf binary
+*.png binary
+*.shp binary
+*.shx binary
+*.dbf binary
