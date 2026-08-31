@@ -1,5 +1,21 @@
 # zambia-vgae-tranching
 
+Settlement-scale graph representation learning for spatial electrification planning in Zambia.
+
+[Reproduce results](#quick-start) · [Reproducibility boundary](REPRODUCIBILITY.md) · [Citation](CITATION.cff)
+
+### At a glance
+
+- 24,550 settlement-scale planning points
+- proximity graph + variational graph autoencoder
+- comparison against k-means and cost-bin tranching
+- connected planning units for local investment interpretation
+- reproducible paper figures and validation checks from frozen artifacts
+
+### Why this matters
+
+Electrification models often return granular point-level technology and cost outputs that are difficult to translate directly into investable planning units. This work adds a topology-aware aggregation layer that preserves spatial structure while producing connected, interpretable planning units and supply-curve bands.
+
 Code and analysis-ready data for a settlement-scale, graph-based spatial
 aggregation study of electrification planning in Zambia. The repository
 supports the paper's connected-planning-unit contribution: a topology-aware
