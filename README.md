@@ -10,7 +10,7 @@ Imperial College London).
 
 ## The study
 
-Least-cost electrification models such as the Global Electrification Platform (GEP) report technology choices and
+Least-cost electrification models such as the OnSSET - Global Electrification Platform (GEP) report technology choices and
 costs for many thousands of small settlement clusters, too fine for investment planning. The study groups these
 clusters into a few cost tranches and then into connected planning units, and asks whether a graph neural network
 (a variational graph autoencoder, VGAE, trained on a nearest-neighbour graph of the clusters) yields planning units
