@@ -1,6 +1,6 @@
 """Design constants fixed by revision/docs/PROTOCOL_AMENDMENT_01.md (4 November 2026).
 
-config.py holds the parameters frozen with PROTOCOL.md and is not edited. Everything that amendment 01 adds or
+config.py holds the parameters fixed by the analysis protocol (PROTOCOL.md) and is not edited. Everything that amendment 01 adds or
 clarifies lives here, so that the runner, the comparison functions and the convergence check read one source.
 """
 from __future__ import annotations
@@ -33,7 +33,7 @@ CONVERGENCE_EXTENDED_EPOCHS = 450
 CONVERGENCE_SNAPSHOTS = (150, 200, 250, 300)
 PREFLIGHT_EMBEDDING_SHA256 = "d08b160a0c624396642eb3460c8670902b20fd18f5d71b849aa3812ce7ffd5cb"
 
-# Training length used by the matrix: the frozen reference unless the §5 check selects otherwise (recorded in DEVIATIONS.md)
+# Training length used by the matrix: the reference length unless the §5 check selects otherwise
 VGAE_EPOCHS_MATRIX = C.VGAE_EPOCHS
 
 

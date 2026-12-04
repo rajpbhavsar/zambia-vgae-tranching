@@ -1,5 +1,5 @@
 """Fixed, documented seed assignment. Every stream is derived from MASTER_SEED with numpy SeedSequence and a stream
-name, so seeds are reproducible, disjoint across streams, and independent of run order. Frozen with the protocol."""
+name, so seeds are reproducible, disjoint across streams, and independent of run order. Fixed with the analysis protocol."""
 from __future__ import annotations
 
 import hashlib

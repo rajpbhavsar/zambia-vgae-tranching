@@ -13,7 +13,7 @@ from revision import planning_layer as P
 from revision.analysis.results import PRIMARY, _partitions, sel
 from revision.examples import select_examples, window
 
-# label-threshold grid around the frozen defaults (0.60 / 0.25 / 0.50, order gms): ±0.10 on each, every rule order.
+# label-threshold grid around the reference defaults (0.60 / 0.25 / 0.50, order gms): ±0.10 on each, every rule order.
 # Fixed in code before any matrix result was read (during phase 1).
 LABEL_GRID = {"grid": (0.50, 0.60, 0.70), "minigrid": (0.15, 0.25, 0.35), "standalone": (0.40, 0.50, 0.60),
               "order": tuple("".join(p) for p in itertools.permutations("gms"))}

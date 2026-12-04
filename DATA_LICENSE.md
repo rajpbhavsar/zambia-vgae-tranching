@@ -4,7 +4,7 @@ This file documents licensing for the data included in this repository. It
 is separate from, and not overridden by, the MIT code licence in
 [LICENSE](LICENSE) (see "Separation of code and data licensing" below).
 
-## Approved project code licence
+## Project code licence
 
 Project-authored code and documentation in this repository (everything
 under `src/`, `scripts/`, `tests/`, `revision/`, `tests_revision/`, and the
@@ -42,7 +42,7 @@ recommended when reusing them.
 
 ## Release v1.1.0 data
 
-Supplementary Data 1 (`data/supplementary_data_1/`, also `Supplementary_Data_1.zip`) and the stored campaign
+Supplementary Data 1 (`data/supplementary_data_1/`, also `Supplementary_Data_1.zip`) and the stored experimental
 outputs attached to release v1.1.0 derive from:
 
 - **World Bank Group, Zambia -- Global Electrification Platform (GEP) V2**: scenario `2_1_0_0_0_0` full results

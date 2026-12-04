@@ -1,6 +1,6 @@
 """Within-tranche and within-unit LCOE dispersion at K = 8.
 
-Descriptive reporting only. Reads the saved partitions and stored metrics of the frozen R1-matrix campaign (0c08a66). No model is
+Descriptive reporting only. Reads the saved partitions and stored metrics of the R1-matrix experimental runs (code version 0c08a66). No model is
 rerun, no partition is altered and no new experiment is run.
 
 Definitions (FE-population weights w_i; cluster FE LCOE l_i in USD/kWh; group g = thematic tranche or connected unit;

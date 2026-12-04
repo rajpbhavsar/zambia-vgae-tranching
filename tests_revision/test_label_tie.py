@@ -1,7 +1,7 @@
-"""Regression test for the 0.50 planning-label threshold tie. The frozen planning-layer code is exercised, never changed.
+"""Regression test for the 0.50 planning-label threshold tie. The planning-layer code of the experimental runs is exercised, never changed.
 
 A unit whose stand-alone PV share is exactly one half in exact arithmetic can be computed as 0.49999999999999994 by the
-frozen pandas summation, so the frozen rule (share >= 0.50) labels it `mixed_transition` instead of
+pandas summation used in the runs, so the reference rule (share >= 0.50) labels it `mixed_transition` instead of
 `offgrid_solar_favourable`. In R1-matrix this affects one five-cluster unit (308 FE people) in five fixed-label rows
 of the k-means `R6|solar=none` sensitivity on union4; no reported comparison uses those rows.
 """
@@ -24,8 +24,8 @@ def test_frozen_rule_mislabels_an_exact_half():
     exact = sum(map(Fraction, w[:3])) / sum(map(Fraction, w))
     sh = P.unit_shares(np.zeros(5, int), tech, w)
     assert exact == Fraction(1, 2)                                            # the inputs' exact share is one half
-    assert float(sh.SA_PV.iat[0]) == 0.49999999999999994                     # frozen floating-point result
-    assert P.planning_labels(sh).iat[0] == "mixed_transition"                 # frozen behaviour (documented, not changed)
+    assert float(sh.SA_PV.iat[0]) == 0.49999999999999994                     # floating-point result of the reference code
+    assert P.planning_labels(sh).iat[0] == "mixed_transition"                 # reference behaviour (documented, not changed)
     assert float(sh.SA_PV.iat[0]) >= 0.50 - 1e-12                             # a tolerance-aware rule would say off-grid solar
 
 

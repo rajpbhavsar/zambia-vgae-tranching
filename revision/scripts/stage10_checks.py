@@ -1,4 +1,4 @@
-"""Targeted read-only checks of unit-level cost errors and planning labels (no training, no new partitions, no change to frozen outputs).
+"""Targeted read-only checks of unit-level cost errors and planning labels (no training, no new partitions, no change to the stored outputs).
 
   python revision/scripts/stage10_checks.py [OUT_DIR]
 Output (write-once, hash-manifested): ZVR_OUT/stage4_2/analysis/R1-matrix_stage10_checks_<UTC time>/

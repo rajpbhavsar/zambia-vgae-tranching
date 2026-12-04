@@ -1,5 +1,5 @@
 """Amendment 02 §1 validation: the S15 cohort metrics on the saved preflight partitions (single technical executions,
-already seen; not results). Checks the exact SSE identity, agreement of the within-unit variance with the frozen
+already seen; not results). Checks the exact SSE identity, agreement of the within-unit variance with the reference
 evaluate()'s unit wRMSE, that cohort-specific means are never worse than the pooled mean, and evaluate_v3's cost.
 Output: ZVR_OUT/stage4_2/cohort_metric_validation.json"""
 from __future__ import annotations

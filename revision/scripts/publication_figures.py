@@ -1430,7 +1430,7 @@ def s8(B, act, part):
 
 # ============================================================================================================ figure set, part 2
 # Visual redesign of the whole figure set and plain-language figure text for energy-system modellers and planners.
-# Frozen evidence only: no value, weight, partition, threshold or case selection changes. Summaries that are new to a figure (Fig 5 window links,
+# Stored results only: no value, weight, partition, threshold or case selection changes. Summaries that are new to a figure (Fig 5 window links,
 # Fig 7c label shares, Fig 8 case profiles, the graphical abstract) are defined in the captions and re-derived independently in figure_crosscheck.py.
 # Figure text: newly electrified population (was FE population); 2025 / 2030 cohort (C1 / C2); linked settlement clusters (F); settlement clusters
 # included in the analysis (active clusters); representative VGAE run (medoid, seed 24); no configuration codes on figures.
@@ -1455,10 +1455,13 @@ def canon_methods(df):
     return df.rename(columns={"LCOE R² between tranches (population-weighted)": R2C})
 
 
+SD1 = ROOT / "data" / "supplementary_data_1"                   # public release: the printed table panels as CSV
+
+
 def find_csv(pred, folders=("PUBLICATION_TABLES", "SI_TABLES")):
-    """First table CSV (publication, then SI) whose content satisfies pred(DataFrame); tables are being renumbered (25 Nov), so look them up by content."""
-    for f in folders:
-        for c in sorted((PP / f).glob("*.csv")):
+    """First table CSV (publication, then SI) whose content satisfies pred(DataFrame); tables are looked up by content, not number."""
+    for d in ([PP / f for f in folders] if PP.is_dir() else [SD1]):
+        for c in sorted(d.glob("*.csv")):
             try:
                 t = pd.read_csv(c, thousands=",")
             except Exception:

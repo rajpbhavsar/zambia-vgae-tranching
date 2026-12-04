@@ -1,5 +1,5 @@
 # Environment of the v1.1.0 analysis (revision/, tests_revision/): Python 3.13.3, Windows 11, CPU only.
-# These are the versions recorded for the experiment campaign. PyTorch is the CPU build; install it from the
+# These are the versions recorded for the experimental runs. PyTorch is the CPU build; install it from the
 # PyTorch CPU index if your platform's default wheel differs:
 #   python -m pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu
 numpy==2.4.4

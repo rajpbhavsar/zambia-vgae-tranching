@@ -49,7 +49,7 @@ LCOE_SENTINEL = 99.0                      # technology LCOE not stored (did not 
 EARTH_RADIUS_KM = 6371.0
 EQUAL_AREA_CRS = "ESRI:102022"            # Africa Albers equal-area
 
-# ---- fixed design parameters (frozen in revision/docs/PROTOCOL.md) ----
+# ---- fixed design parameters (set in the analysis protocol, PROTOCOL.md, before the experimental runs) ----
 K_NEIGHBOURS = 8
 K_SENSITIVITY = (4, 16)
 EDGE_CAP_KM = 20.0

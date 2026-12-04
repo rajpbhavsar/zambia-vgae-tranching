@@ -30,14 +30,14 @@ that are spatially coherent while retaining the cost information of the underlyi
   connectivity-floor decomposition, representation probes, cohort-specific costs, review candidate nodes and
   within-unit cost dispersion.
 
-The experiment campaign comprises 339 runs from one fixed code version. Exploratory quantities in the post-run
+The study comprises 339 experimental runs, all executed from one fixed code version. Exploratory quantities in the post-run
 checks are labelled as such in the code and outputs and do not replace a reported result.
 
 ## Releases
 
 | Release | Content |
 |---|---|
-| **v1.1.0** (current) | The analysis described above: code in `revision/` and `tests_revision/`, Supplementary Data 1 in `data/supplementary_data_1/`, and the stored campaign outputs (analysis-ready dataset, graphs, configurations and seeds, method assignments, stored representations and per-run metrics) as a release asset. See [REPRODUCIBILITY.md](REPRODUCIBILITY.md#release-v110). |
+| **v1.1.0** (current) | The analysis described above: code in `revision/` and `tests_revision/`, Supplementary Data 1 in `data/supplementary_data_1/`, and the stored experimental outputs (analytical dataset, graphs, configurations and seeds, method assignments, stored representations and per-run metrics) as a release asset. See [REPRODUCIBILITY.md](REPRODUCIBILITY.md#release-v110). |
 | **v1.0.0** | The earlier analysis of 24,550 DRE Atlas settlements matched to GEP 2030 results (k-means, cost-bin and VGAE tranching at K = 8): `src/`, `scripts/`, `tests/`, `data/processed/`, `results/`. These files are unchanged in v1.1.0 and are reproduced as described below. |
 
 The v1.0.0 tag is not moved; it remains the reproduction reference for that analysis.
@@ -54,7 +54,7 @@ python -m pytest tests_revision       # tests that need the source data or store
 ```
 
 To check the reported numbers against the stored outputs, download
-`zambia-vgae-tranching-v1.1.0-campaign-outputs.zip` from the release page, extract it in the repository root
+`zambia-vgae-tranching-v1.1.0-experimental-outputs.zip` from the release page, extract it in the repository root
 (it creates `outputs/`) and follow [REPRODUCIBILITY.md](REPRODUCIBILITY.md#release-v110). Supplementary Data 1 is
 in `data/supplementary_data_1/` (also attached to the release as `Supplementary_Data_1.zip`); its `README.md` is
 the data dictionary and `MANIFEST_sha256.csv` lists the SHA-256 of every file.
@@ -74,7 +74,7 @@ python scripts/validate_release.py
 `requirements-dev.txt` additionally installs `pytest` for the test suite (`python -m pytest -q tests`).
 `requirements-training.txt` lists the optional dependencies (PyTorch, PyTorch Geometric) needed only to inspect or
 rerun the v1.0.0 VGAE training code. `scripts/reproduce_paper_results.py` regenerates the v1.0.0 Figures 2-9 and
-S1-S2 under `results/reproduced/` from frozen inputs; Figure 1 of v1.0.0 is a checksum-pinned manual asset.
+S1-S2 under `results/reproduced/` from archived inputs; Figure 1 of v1.0.0 is a checksum-pinned manual asset.
 
 ## Repository layout
 
@@ -88,11 +88,11 @@ revision/                     analysis code of release v1.1.0
 tests_revision/               tests of the v1.1.0 code
 data/
   supplementary_data_1/         Supplementary Data 1 (v1.1.0): table panels and per-run results as CSV, data dictionary, checksums
-  processed/                    frozen v1.0.0 analysis-ready table, method assignments, graph and embeddings
+  processed/                    archived v1.0.0 analysis-ready table, method assignments, graph and embeddings
   external/natural_earth/       Natural Earth 1:10m Admin-0 boundaries (public domain)
 src/, scripts/, tests/        v1.0.0 analysis, reproduction and validation code
 results/                      v1.0.0 result tables and reference figures
-checksums/                    v1.0.0 frozen-artifact manifest; SHA-256 of every tracked file
+checksums/                    v1.0.0 archived-input manifest; SHA-256 of every tracked file
 ```
 
 ## Source data and licences

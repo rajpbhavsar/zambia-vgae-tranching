@@ -70,7 +70,7 @@ def build_model(kind: str, in_dim: int | None, n_nodes: int):
 def train(kind: str, X: np.ndarray | None, edges_idx: np.ndarray, n_nodes: int, seed: int, log_path: Path,
           epochs: int = C.VGAE_EPOCHS, threads: int = 4, snapshot_epochs: tuple = (), snapshot_dir: Path | None = None) -> tuple[np.ndarray, dict]:
     """Train one model and return (mu embedding, run summary). `edges_idx` is a (2, E) array of undirected edges
-    over node positions; it is made directed in both orientations as in the frozen code.
+    over node positions; it is made directed in both orientations as in the v1.0.0 code.
     `snapshot_epochs` (multiples of 10; used by the training-length check) saves the evaluation-mode mu that is
     already computed at those epochs to `snapshot_dir`/mu_epochNNNN.npy. It draws no random numbers, so the
     training trajectory is unchanged."""

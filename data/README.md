@@ -7,7 +7,7 @@
   lists the SHA-256 of every file. The analysis-ready dataset, graphs and
   per-run model outputs of v1.1.0 are attached to the release as a separate
   archive (see [../REPRODUCIBILITY.md](../REPRODUCIBILITY.md#release-v110)).
-- `processed/` -- v1.0.0: frozen analysis-ready table, method-assignment
+- `processed/` -- v1.0.0: archived analysis-ready table, method-assignment
   tables, stored proximity graph, and persisted VGAE embeddings. See
   [../checksums/frozen_artifacts.csv](../checksums/frozen_artifacts.csv) for
   the full manifest with SHA-256 checksums and roles.

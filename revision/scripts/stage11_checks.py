@@ -1,4 +1,4 @@
-"""Targeted read-only checks of review-candidate nodes and unit-level errors (no training, no new partitions, no change to frozen outputs).
+"""Targeted read-only checks of review-candidate nodes and unit-level errors (no training, no new partitions, no change to the stored outputs).
 
   python revision/scripts/stage11_checks.py [OUT_DIR]
 Output (write-once, hash-manifested): ZVR_OUT/stage4_2/analysis/R1-matrix_stage11_checks_<UTC time>/
