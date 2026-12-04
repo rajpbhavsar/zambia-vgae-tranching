@@ -1,0 +1,4 @@
+Technology (GEP),Share of newly electrified population,Share of VGAE excess squared error over REDCAP (30-seed median),wRMSE (USD/kWh): VGAE 30-seed median / REDCAP / SKATER,Share of this technology's newly electrified population in units dominated by another technology: VGAE 30-seed median / REDCAP / SKATER
+Grid,0.831,0.55,0.0591 / 0.0485 / 0.0515,0.020 / 0.030 / 0.030
+PV mini-grid,0.111,0.14,0.0768 / 0.0601 / 0.0633,0.520 / 0.531 / 0.515
+Stand-alone PV,0.057,0.31,0.1132 / 0.0578 / 0.0804,0.959 / 0.524 / 0.814

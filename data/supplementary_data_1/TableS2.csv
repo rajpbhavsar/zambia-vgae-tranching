@@ -1,0 +1,12 @@
+Method,Input features,Use of the graph,K or B,Seeds
+VGAE,Six features,Encoder propagates over the 8-NN graph; units formed on the same graph,"K ∈ {4, 6, 8, 12, 16}",30 training seeds × 5 downstream k-means seeds
+GAE (no probabilistic term),Six features,"As VGAE, without the probabilistic term","K ∈ {4, 6, 8, 12, 16}",10 × 5
+Graph-only VGAE,none,"Graph only, no features","K ∈ {4, 6, 8, 12, 16}",10 × 5
+"Neighbourhood averaging (no training, h = 1, 2, 4 hops)",Six features,Fixed averaging over h-hop neighbourhoods of the 8-NN graph,"K ∈ {4, 6, 8, 12, 16}",5 / 5 / 5 k-means seeds
+k-means,Six features,None in grouping; units formed on the 8-NN graph,"K ∈ {4, 6, 8, 12, 16}",5 seeds
+Cost bins (equal population),LCOE,None in grouping; units formed on the 8-NN graph,"K ∈ {4, 6, 8, 12, 16}",Deterministic
+Cost bins (equal count),LCOE,None in grouping; units formed on the 8-NN graph,"K ∈ {4, 6, 8, 12, 16}",Deterministic
+REDCAP,Six features,Contiguity constraint on the 8-NN graph; full-order Ward linkage,"B: 22 budgets, 254-5,713; main comparison B = 483",Deterministic
+SKATER,Six features,Cuts the attribute-weighted minimum spanning tree of the 8-NN graph,Same budgets B,Deterministic
+Location only (k-means on projected coordinates),"projected x, y",None in grouping; units formed on the 8-NN graph,K = 8,5 seeds
+Random grouping,none,None in grouping; units formed on the 8-NN graph,K = 8,5 seeds

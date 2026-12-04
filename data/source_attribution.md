@@ -25,7 +25,25 @@ This project deliberately used only this one GEP V2 scenario and only its
 2030 fields -- not the GEP Climate results, not the full ~95-scenario GEP V2
 collection, and not a fresh OnSSET rerun.
 
-## 2030 fields and terminology
+## Release v1.1.0 sources
+
+The v1.1.0 analysis uses the same two World Bank Group datasets (both
+CC BY 4.0, ENERGYDATA.INFO) in a different form:
+
+- GEP V2 Zambia, scenario `2_1_0_0_0_0`: the full results file
+  (`zm-2-2_1_0_0_0_0.csv`), from which the 2025 and 2030 first-electrification
+  fields of every settlement cluster are read, and the settlement-cluster
+  polygons of the same dataset (`Zambia_final_clusters`, `zm-1`).
+- DRE Atlas Zambia settlements with polygons (24,552 rows), linked to the GEP
+  clusters by polygon overlap (PVOUT and settlement attributes).
+
+File hashes, variables and acquisition are given in
+[../REPRODUCIBILITY.md](../REPRODUCIBILITY.md#source-data-not-redistributed).
+The definitions of the fields used are in
+`data/fq2_data_dictionary.csv` of the stored outputs and in
+[supplementary_data_1/README.md](supplementary_data_1/README.md).
+
+## 2030 fields and terminology (v1.0.0)
 
 - **PVOUT** (internal field `solar_ghi`, sourced from the DRE `pv_value`
   field): long-term average daily photovoltaic electricity output per

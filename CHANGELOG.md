@@ -1,6 +1,25 @@
 # Changelog
 
-## v1.0.0 (in preparation)
+## v1.1.0 (2026-12-04)
+
+Analysis of the study *Improved electrification planning through graph-based spatial aggregation*. The v1.0.0
+files (`src/`, `scripts/`, `tests/`, `data/processed/`, `results/`, `data/external/`) are unchanged.
+
+- Analysis code in `revision/` and its tests in `tests_revision/`: data build from the GEP v2 Zambia scenario
+  results and the DRE Atlas settlement polygons (20,055 settlement clusters), feature and graph construction, the
+  VGAE and comparison methods (graph autoencoder, graph-only VGAE, neighbourhood averaging, k-means, cost bins,
+  REDCAP, SKATER, diagnostic controls), the 339-run experiment campaign runner, evaluation metrics, independent
+  recomputation, post-run checks, analysis tables and figures.
+- Supplementary Data 1 in `data/supplementary_data_1/`: every printed table panel as CSV, per-run results of the 339
+  runs, sensitivity, robustness and diagnostic results, a data dictionary (`README.md`) and SHA-256 checksums;
+  attached to the release as `Supplementary_Data_1.zip`.
+- Stored campaign outputs attached to the release (analysis-ready dataset, graphs, experiment matrix and seeds,
+  method assignments, stored representations and metrics of every run, post-run analysis outputs).
+- `requirements-revision.txt` (environment of the v1.1.0 analysis); README, REPRODUCIBILITY, DATA_LICENSE,
+  CITATION.cff and data documentation updated; `checksums/release_files.sha256` regenerated for all tracked
+  files.
+
+## v1.0.0
 
 Initial public release supporting the manuscript's connected planning-unit
 contribution.

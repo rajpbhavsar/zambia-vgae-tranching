@@ -1,0 +1,9 @@
+Method (runs),Pooled within-tranche variance ((USD/kWh)²),Pooled within-tranche SD (USD/kWh),Residual share of total variance (1 − R²),"Individual tranche SD, smallest to largest (USD/kWh)","Individual tranche SD, population-weighted median (USD/kWh)"
+VGAE (30 seeds),0.00620 [0.00531–0.00652],0.0788,0.822,0.0602–0.1096,0.0728
+GAE (no probabilistic term; 10),0.00616 [0.00561–0.00633],0.0785,0.817,0.0614–0.1088,0.0733
+"Neighbourhood averaging (no training, two hops; 5)",0.00619 [0.00618–0.00620],0.0786,0.820,0.0593–0.1082,0.0740
+k-means (5),0.00068 [0.00068–0.00068],0.0261,0.090,0.0115–0.0394,0.0202
+Cost bins (equal population),0.00016,0.0125,0.021,0.0016–0.0218,0.0107
+Cost bins (equal count),0.00067,0.0260,0.089,0.0017–0.0342,0.0342
+Location only (5),0.00687 [0.00687–0.00687],0.0829,0.910,0.0763–0.0964,0.0806
+Random grouping (5),0.00746 [0.00744–0.00748],0.0864,0.989,0.0846–0.0880,0.0862

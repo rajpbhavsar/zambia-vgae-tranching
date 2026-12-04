@@ -1,0 +1,5 @@
+Category,Unit-level outputs
+A. Conserved,Newly electrified population per unit and cohort; Investment per unit and cohort: at step start (undiscounted) and present value (8% to 2020); New capacity per unit and cohort (kW)
+B. Directly computable,Unit identifier and member GEP clusters; Technology composition (population shares) and descriptive label; Population-weighted unit mean LCOE and within-unit LCOE dispersion; Review candidate nodes; Household equivalents (newly electrified people divided by GEP's people per household)
+C. Needs transformation or verification,Annual electricity demand; technology-specific capacity
+D. Missing for valid downstream modelling,Customer connections; load and resource profiles; generation characteristics; existing capacity; network topology and losses; techno-economic parameters; discount rate; policy constraints

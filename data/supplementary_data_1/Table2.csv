@@ -1,0 +1,9 @@
+Method,"Fragments per tranche, 8-NN training graph",LCOE R² between tranches (population-weighted),"Within-tranche LCOE variance, pooled ((USD/kWh)²)","η² solar resource, PVOUT (cluster-weighted)",η² MV distance (cluster-weighted),Largest step between adjacent tranche means (USD/kWh)
+VGAE (30 seeds),60.3 [47.8–67.9],0.18 [0.14–0.30],0.00620 [0.00531–0.00652],0.67 [0.57–0.78],0.63 [0.54–0.67],0.045 [0.029–0.069]
+GAE (no probabilistic term; 10),58.2,0.18,0.00616,0.71,0.62,0.040
+"Neighbourhood averaging (no training, two hops; 5)",53.8,0.18,0.00619,0.73,0.64,0.041
+k-means (5),397.5,0.91,0.00068,0.56,0.59,0.075
+Cost bins (equal population),560.2,0.98,0.00016,0.01,0.08,0.068
+Cost bins (equal count),714.1,0.91,0.00067,0.24,0.11,0.093
+Location only (5),2.6,0.09,0.00687,0.67,0.04,0.050
+Random grouping (5),"1,292.4",0.01,0.00746,0.00,0.00,0.016

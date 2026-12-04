@@ -1,0 +1,13 @@
+Diagnostic (K = 8),Representative VGAE run,"VGAE, 30 runs: median [IQR; min–max]",REDCAP,SKATER
+Units with at least 30 clusters (size threshold of the review candidate rule),120,–,200,163
+Units also meeting the dominance rule (one technology holding at least 0.60 of the newly electrified population),97,–,146,123
+Units containing at least one review candidate,97,–,120,108
+Review candidate nodes (clusters),"5,009","4,992.5 [4,615–5,202.2; 3,673–6,124]","2,465","3,767"
+Newly electrified population in review candidate nodes (% of total),6.6,6.6 [6.2–7.3; 5.5–8.9],5.1,6.4
+Review candidates with an alternative GEP cost for the unit-dominant technology: count (% of review candidates),175 (3.5),7.4 [4.8–10.1; 0.9–21.5] (% of review candidates),507 (20.6),688 (18.3)
+Review candidates whose alternative cost is below the GEP-chosen LCOE,0,–,0,0
+Review candidates: stand-alone PV in grid-dominated units,"3,825",–,"1,212","2,164"
+Review candidates: PV mini-grid in grid-dominated units,"1,004",–,742,905
+Review candidates: all other combinations,180,–,511,698
+Newly electrified population in units eligible for review candidates (%),83.4,–,70.3,64.9
+Squared LCOE error in units where no review candidate can arise (%),25.8,–,34.2,31.8

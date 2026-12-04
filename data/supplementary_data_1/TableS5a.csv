@@ -1,0 +1,13 @@
+Partition,Planning label,Clusters,Newly electrified population (%),"MV distance, population-weighted median [p25–p75] (km)","MV distance, unweighted median (km)"
+Representative VGAE run,Grid-favourable,"14,525",85.4,6.9 [2.0–14.9],4.8
+Representative VGAE run,Mini-grid candidate,"4,184",12.8,26.8 [17.3–47.6],25.7
+Representative VGAE run,Off-grid-solar favourable,253,0.1,2.1 [0.8–5.6],1.2
+Representative VGAE run,Mixed / transition,"1,093",1.7,18.1 [8.8–30.9],18.1
+REDCAP,Grid-favourable,"10,427",82.9,7.3 [2.1–15.9],5.5
+REDCAP,Mini-grid candidate,"4,755",12.2,28.7 [15.5–50.1],23.6
+REDCAP,Off-grid-solar favourable,"2,477",1.6,5.0 [1.8–23.4],2.3
+REDCAP,Mixed / transition,"2,396",3.3,7.3 [3.6–11.9],6.6
+SKATER,Grid-favourable,"11,823",83.4,7.3 [2.1–15.7],6.0
+SKATER,Mini-grid candidate,"4,672",12.8,29.4 [14.2–52.5],22.9
+SKATER,Off-grid-solar favourable,537,0.3,2.6 [1.4–7.2],1.7
+SKATER,Mixed / transition,"3,023",3.6,7.3 [2.5–19.4],3.8

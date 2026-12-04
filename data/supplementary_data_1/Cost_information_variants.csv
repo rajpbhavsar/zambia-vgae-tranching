@@ -1,0 +1,10 @@
+Variant,Comparator units (B),VGAE median (10 seeds),REDCAP,SKATER,VGAE seeds better than REDCAP / SKATER (of 10)
+Graph: k = 4 nearest neighbours,1217,0.0576,0.0479,0.0499,0 / 0
+Graph: k = 16 nearest neighbours,225,0.0699,0.0494,0.0569,0 / 0
+Graph: k = 8 with 20 km edge cap,528,0.0642,0.0498,0.0552,0 / 0
+Features: five features (LCOE omitted),458,0.0686,0.0578,0.0618,0 / 0
+Features: four exogenous features (no OnSSET outputs),379,0.0697,0.0575,0.0615,0 / 0
+Features: demand tier omitted,485,0.0652,0.0509,0.0554,0 / 0
+Features: demand tier z-scored,490,0.0629,0.0403,0.0462,0 / 0
+Features: GHI instead of PVOUT,493,0.0651,0.0488,0.0546,0 / 0
+Features: solar resource omitted,744,0.0596,0.0430,0.0468,0 / 0

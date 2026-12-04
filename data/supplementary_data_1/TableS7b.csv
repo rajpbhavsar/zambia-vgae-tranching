@@ -1,0 +1,11 @@
+Metric,Min,5th pct,25th pct,Median,75th pct,95th pct,Max
+wRMSE (USD/kWh),0.0639,0.0639,0.0648,0.0658,0.0668,0.0685,0.0710
+W1 (USD/kWh),0.0258,0.0269,0.0280,0.0291,0.0298,0.0320,0.0351
+Between-unit R² of LCOE,0.332,0.379,0.409,0.426,0.444,0.458,0.459
+"Within-unit LCOE SD, population-weighted median over units (USD/kWh)",0.0622,0.0625,0.0630,0.0644,0.0652,0.0666,0.0670
+2025 cohort: wRMSE against unit means of that cohort (USD/kWh),0.0510,0.0518,0.0524,0.0529,0.0546,0.0569,0.0605
+2030 cohort: wRMSE against unit means of that cohort (USD/kWh),0.0577,0.0590,0.0602,0.0625,0.0645,0.0663,0.0664
+Connected units,382.0,420.8,458.5,482.5,502.0,535.5,543.0
+Median unit extent (km),15.4,16.0,17.1,17.5,18.5,19.4,19.6
+Lower population-weighted median of unit extents (km),74.2,84.6,92.3,100.9,110.2,123.8,126.4
+Newly electrified population in units mixing the two cohorts (%),97.1,97.4,97.7,97.9,98.2,98.5,98.7

@@ -1,0 +1,8 @@
+Sensitivity (K = 8),Representative VGAE run,REDCAP,SKATER
+Newly electrified population whose planning label changes over the 162 label-threshold settings: min / median / max (%),0.0 / 4.1 / 13.1,0.0 / 5.3 / 15.8,0.0 / 5.2 / 16.3
+"Review candidates over the 20 threshold settings (minimum unit size 1, 10, 30, 50, 100 clusters × dominance 0.5, 0.6, 0.7, 0.8): min–max","1,439–7,522","184–4,457","454–6,128"
+"Clusters that are review candidates in at least one of the 30 VGAE seeds (newly electrified population, % of total)","10,279 (17.9)",–,–
+"Clusters that are review candidates in at least 15 of the 30 VGAE seeds (newly electrified population, % of total)","5,139 (6.4)",–,–
+Clusters that are review candidates in all 30 VGAE seeds,417,–,–
+Clusters that are candidates in at least one but fewer than 5 of the 30 seeds (%),20.3,–,–
+Comparator review candidates that are also candidates in at least 15 of the 30 VGAE seeds,–,"1,550 of 2,465","2,356 of 3,767"

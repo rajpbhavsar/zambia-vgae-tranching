@@ -1,0 +1,9 @@
+Quantity,Value
+GEP–DRE polygon overlap pairs,"27,393"
+Linked settlement clusters (including those already electrified) / clusters in the analysis,"21,871 / 20,055"
+DRE settlement records / settlements overlapping a linked settlement cluster,"24,552 / 24,297"
+Linked settlement clusters overlapping exactly one DRE polygon (%),85.2
+Overlap with the selected DRE polygon as a share of the GEP polygon: 1st / 5th / 10th / 25th / 50th / 75th percentile,0.013 / 0.091 / 0.142 / 0.245 / 0.386 / 0.553
+Overlap with the selected DRE polygon as a share of the DRE polygon: same percentiles,0.000 / 0.004 / 0.070 / 0.711 / 0.886 / 0.956
+Clusters with overlap below 1% of both polygons: linked / in the analysis (set A),170 / 163
+Clusters with overlap below 5% of the GEP polygon: linked / in the analysis (set B),576 / 537

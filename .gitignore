@@ -12,3 +12,6 @@ results/reproduced/tables/*
 results/reproduced/validation/*
 
 !results/reproduced/README.md
+
+# stored campaign outputs of v1.1.0 (release asset; extract locally)
+outputs/

@@ -1,0 +1,7 @@
+Evaluation graph,Status,Edges,Connected components,Isolated clusters,Minimum set by the graph at K = 8 (fragments per tranche),"Raw fragment ratio, non-spatial / VGAE (range over K and baselines)",Ratio of fragments above the graph minimum (range),Repeated fragment ratio (range)
+8-NN (training),Training and primary evaluation graph,"97,346",7,0,1.0,5.71–11.87,5.81–12.08,5.84–12.24
+4-NN,"Sensitivity, retrained","50,033",71,0,8.9,5.80–10.81,6.08–12.26,6.36–12.76
+16-NN,"Sensitivity, retrained","191,194",2,0,1.0,3.37–8.79,3.42–8.98,3.43–8.98
+"8-NN, 20 km cap","Sensitivity, retrained","96,057",43,11,5.4,5.44–10.75,5.68–11.59,5.88–11.99
+10 km radius,"Exploratory, evaluation only","391,742",384,137,48.0,2.37–5.21,4.04–7.30,4.31–7.95
+5 km radius,"Exploratory, evaluation only","119,496","2,133",958,266.6,1.86–3.32,5.39–9.30,6.37–11.83

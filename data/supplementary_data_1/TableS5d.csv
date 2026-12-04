@@ -1,0 +1,8 @@
+"Group (representative VGAE run, K = 8)",Clusters,Newly electrified population (% of total),"Current MV distance, population-weighted median [p25–p75] (km)",Newly electrified population more than 15 km from current MV (% of group),"Current HV distance, population-weighted median (km)","Planned HV distance, population-weighted median (km)"
+All clusters in grid-favourable units,"14,525",85.4,6.9 [2.0–14.9],24.9,20.3,15.4
+GEP grid clusters in grid-favourable units,"8,969",78.3,6.6 [1.7–14.0],23.4,19.5,14.9
+Other-technology clusters in grid-favourable units,"5,556",7.2,11.5 [5.6–28.2],41.2,29.5,20.9
+"GEP grid clusters in grid-favourable units, 2025 cohort","6,596",60.7,4.7 [0.0–11.9],14.8,16.5,13.2
+"GEP grid clusters in grid-favourable units, 2030 cohort","2,373",17.6,15.9 [7.6–24.8],52.9,30.4,22.1
+"All GEP grid clusters (any unit), 2025 cohort","7,040",63.6,5.0 [0.7–13.1],16.9,17.0,13.4
+"All GEP grid clusters (any unit), 2030 cohort","2,681",19.5,16.8 [8.2–24.8],55.3,29.4,21.3

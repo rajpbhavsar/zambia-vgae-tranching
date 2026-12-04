@@ -1,0 +1,5 @@
+Sensitivity,Comparison scope,Jobs by method
+"Feature variants (five features without LCOE; four exogenous features; six features with the demand tier excluded or z-scored, or with solar resource as GHI or omitted)",Compared at K = 8 (comparator budgets exist at K = 8 only),"k-means: 30, REDCAP: 6, SKATER: 6, neighbourhood averaging, two hops: 20, VGAE: 60"
+"Graph variants (4-NN, 16-NN, 8-NN capped at 20 km), retrained on each graph",Compared at K = 8,"REDCAP: 3, SKATER: 3, neighbourhood averaging, one hop: 15, neighbourhood averaging, two hops: 15, neighbourhood averaging, four hops: 15, VGAE: 30"
+"Training length (300 epochs, checkpoints at 150)","K ∈ {4, 6, 8, 12, 16}",VGAE: 10
+All jobs,,339

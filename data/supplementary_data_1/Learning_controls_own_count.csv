@@ -1,0 +1,7 @@
+Representation,Seeds,Units at K = 8 (median) = comparator units B,wRMSE: method (median),wRMSE: REDCAP,wRMSE: SKATER,wRMSE ratio to REDCAP,W1: method (median),W1: REDCAP,W1: SKATER,W1 ratio to REDCAP
+VGAE (trained),30,483,0.0658,0.0505,0.0549,1.30,0.0291,0.0187,0.0197,1.56
+GAE (no probabilistic term; trained),10,466,0.0662,0.0507,0.0555,1.31,0.0286,0.0188,0.0203,1.52
+Graph-only VGAE (no features),10,793,0.0652,0.0427,0.0462,1.53,0.0279,0.0128,0.0145,2.18
+"Neighbourhood averaging (no training, 1 hop)",5,698,0.0655,0.0446,0.0492,1.47,0.0275,0.0144,0.0163,1.91
+"Neighbourhood averaging (no training, 2 hops)",5,430,0.0668,0.0520,0.0570,1.28,0.0283,0.0197,0.0211,1.44
+"Neighbourhood averaging (no training, 4 hops)",5,336,0.0688,0.0546,0.0602,1.26,0.0301,0.0216,0.0243,1.39

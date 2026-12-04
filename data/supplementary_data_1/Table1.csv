@@ -1,0 +1,8 @@
+Feature,Source field (GEP or DRE),Unit,Transformation and preprocessing,Role
+Size,GEP `Pop2020`,people (2020),"log(1 + x), then z-score; all values positive",Exogenous attribute
+Demand tier,GEP `EnergyPerSettlement{step}` / `NewConnections{step}` (demand intensity),0/1 indicator,"1 if demand intensity exceeds 400 kWh/person/yr (urban tier, 610.8), else 0 (rural tier, 163.9); not standardised",Scenario demand
+Solar resource (PVOUT),DRE `pv_value` (Solargis PVOUT) of the largest-overlap DRE polygon,"kWh/kWp/day, long-term average",z-score,Exogenous attribute
+Distance to the medium-voltage network,GEP `CurrentMVLineDist`,km,"log(1 + x), then z-score; zero distances occur and are kept by log(1 + x)",Exogenous attribute
+LCOE,GEP `MinimumOverallLCOE{step}`,"USD/kWh (11-year or 6-year horizon, by cohort)",z-score,Model output
+Investment intensity,GEP `InvestmentCost{step}` / `NewConnections{step}`,USD per newly electrified person (capital cost at step start),"log, then z-score; all values positive",Model output
+Weight: newly electrified population (not a feature),GEP `NewConnections{step}` at the first electrification step,people,"Summed for unit population; weights cost means, technology shares and the population-weighted metrics; sets equal-population cost bins; no weight in graph construction, training, k-means or regionalisation",Weight

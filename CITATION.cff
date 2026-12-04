@@ -1,9 +1,28 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
-title: "zambia-vgae-tranching: settlement-scale graph-based spatial aggregation for Zambia electrification planning"
+message: "If you use this software or data, please cite it as below."
+title: "zambia-vgae-tranching: graph-based spatial aggregation of settlement-scale electrification planning outputs for Zambia"
 type: software
 authors:
   - family-names: Bhavsar
     given-names: Raj P.
-version: 1.0.0
+    affiliation: "Department of Chemical Engineering, Imperial College London"
+  - family-names: Hawkes
+    given-names: Adam
+    affiliation: "Department of Chemical Engineering, Imperial College London"
+version: 1.1.0
+date-released: 2026-12-04
+license: MIT
 repository-code: "https://github.com/rajpbhavsar/zambia-vgae-tranching"
+abstract: >-
+  Code, analysis-ready data, stored model outputs and numerical results of the study "Improved electrification
+  planning through graph-based spatial aggregation": settlement clusters of the Global Electrification Platform
+  (GEP) v2 Zambia scenario are grouped into cost tranches and connected planning units with a variational graph
+  autoencoder and compared with non-spatial baselines and contiguity-constrained regionalisation (REDCAP, SKATER).
+  Derived data are subject to the CC BY 4.0 attribution terms of the World Bank Group source datasets (see
+  DATA_LICENSE.md).
+keywords:
+  - electrification planning
+  - spatial aggregation
+  - graph neural networks
+  - variational graph autoencoder
+  - Zambia

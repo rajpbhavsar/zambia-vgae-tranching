@@ -1,0 +1,11 @@
+Representation,Seeds (median shown),"AUC, inner-product score","AUC, negative squared-distance score"
+"VGAE, 150 epochs",30,0.960,0.994
+"VGAE, 300 epochs",10,0.975,0.995
+GAE (no probabilistic term),10,0.966,0.995
+Graph-only VGAE,10,0.997,0.999
+"VGAE, five features without LCOE",10,0.957,0.994
+"VGAE, four exogenous features",10,0.957,0.993
+"Neighbourhood averaging (no training, 2 hops)",deterministic,0.893,0.992
+Six input features (6 dimensions),deterministic,0.759,0.770
+Projected coordinates (2 dimensions),deterministic,0.832,0.999
+"Random Gaussian (8 dimensions, null)",1 draw,0.498,0.499

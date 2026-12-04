@@ -1,0 +1,12 @@
+Family,Method,Input features,Graph use,Output,Number of tranches K or of connected units B,Jobs (seeds),Evaluation role
+Neighbourhood-propagation tranching,VGAE,Six features,Encoder propagates over the 8-NN graph,K tranches (k-means on embeddings); connected planning units = connected components of each tranche (their number B is an outcome),"K ∈ {4, 6, 8, 12, 16}",30 training seeds × 5 downstream k-means seeds,Evaluated method (primary)
+,GAE (no probabilistic term),Six features,"As VGAE, without the probabilistic term",As VGAE,"K ∈ {4, 6, 8, 12, 16}",10 × 5,Control: probabilistic term
+,Graph-only VGAE,none,"Graph only, no features",As VGAE,"K ∈ {4, 6, 8, 12, 16}",10 × 5,Control: feature information
+,"Neighbourhood averaging (no training, h = 1, 2, 4 hops)",Six features,Fixed averaging over h-hop neighbourhoods of the 8-NN graph,As VGAE,"K ∈ {4, 6, 8, 12, 16}",5 / 5 / 5 k-means seeds,Control: training
+Non-spatial grouping,k-means,Six features,None in grouping; units formed on the 8-NN graph,As VGAE,"K ∈ {4, 6, 8, 12, 16}",5 seeds,Non-spatial baseline (feature space)
+,Cost bins (equal population),LCOE,None in grouping,LCOE bins with equal newly electrified population; units as above,"K ∈ {4, 6, 8, 12, 16}",Deterministic,Non-spatial baseline (cost only)
+,Cost bins (equal count),LCOE,None in grouping,LCOE bins with equal numbers of clusters; units as above,"K ∈ {4, 6, 8, 12, 16}",Deterministic,Non-spatial baseline (cost only; earlier binning rule)
+Contiguity-constrained regionalisation (heuristic),REDCAP,Six features,Contiguity constraint on the 8-NN graph; full-order Ward linkage,B connected planning units directly (no tranche level),"B: 22 budgets, 254-5,713; main comparison B = 483",Deterministic,Spatial benchmark
+,SKATER,Six features,Pruning of the minimum spanning tree of the 8-NN graph,B connected planning units directly (no tranche level),Same budgets B,Deterministic,Spatial benchmark
+Diagnostic controls,Location only (k-means on projected coordinates),"projected x, y",None,As VGAE,K = 8,5 seeds,Location-only reference
+,Random grouping,none,None,As VGAE,K = 8,5 seeds,Null reference

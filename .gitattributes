@@ -14,6 +14,7 @@ data/processed/** -text
 results/tables/** -text
 results/figures/paper/** -text
 data/external/natural_earth/** -text
+data/supplementary_data_1/** -text
 
 *.pdf binary
 *.png binary

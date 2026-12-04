@@ -1,0 +1,15 @@
+Partition (K = 8),Unit class under the review candidate rule,Units,Share of total squared error (%),Share of newly electrified population (%),Units among the top 10% by error,Share of the top-10% units' error (%),Units among the 10 largest-error units
+Representative VGAE run,"At least 30 clusters, dominant technology at least 0.60, other technologies present (candidates possible)",97,74.2,72.9,36,84.0,9
+Representative VGAE run,"At least 30 clusters, no technology at 0.60 (no candidate possible)",23,13.7,10.5,8,16.0,1
+Representative VGAE run,Fewer than 30 clusters (no candidate possible),320,12.1,16.6,0,0.0,0
+Representative VGAE run,All classes where no review candidate is possible (sum of the rows above other than 'candidates possible'),343,25.8,27.1,8,16.0,1
+REDCAP (483 units),"At least 30 clusters, dominant technology at least 0.60, other technologies present (candidates possible)",120,65.8,47.5,40,83.5,8
+REDCAP (483 units),"At least 30 clusters, no technology at 0.60 (no candidate possible)",54,10.1,9.9,1,4.9,1
+REDCAP (483 units),"At least 30 clusters, one technology only (no candidate possible)",26,10.1,12.9,6,9.4,1
+REDCAP (483 units),Fewer than 30 clusters (no candidate possible),283,14.0,29.7,2,2.2,0
+REDCAP (483 units),All classes where no review candidate is possible (sum of the rows above other than 'candidates possible'),363,34.2,52.5,9,16.5,2
+SKATER (483 units),"At least 30 clusters, dominant technology at least 0.60, other technologies present (candidates possible)",108,68.2,49.3,40,84.9,9
+SKATER (483 units),"At least 30 clusters, no technology at 0.60 (no candidate possible)",40,14.7,10.8,7,13.0,1
+SKATER (483 units),"At least 30 clusters, one technology only (no candidate possible)",15,3.1,4.8,1,1.2,0
+SKATER (483 units),Fewer than 30 clusters (no candidate possible),320,14.1,35.1,1,0.8,0
+SKATER (483 units),All classes where no review candidate is possible (sum of the rows above other than 'candidates possible'),375,31.8,50.7,9,15.1,1

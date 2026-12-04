@@ -1,0 +1,7 @@
+Representation,Seeds,"Units, median [min–max]","wRMSE, median [min–max]","W1, median [min–max]",VGAE × control seed pairs with VGAE better on wRMSE (%),VGAE × control seed pairs with VGAE better on W1 (%)
+VGAE (trained),30,482.5 [382–543],0.0658 [0.0639–0.0710],0.0291 [0.0258–0.0351],–,–
+GAE (no probabilistic term; trained),10,466 [412–508],0.0662 [0.0639–0.0699],0.0286 [0.0272–0.0341],56,49
+Graph-only VGAE (no features),10,793 [743–854],0.0652 [0.0639–0.0662],0.0279 [0.0264–0.0293],34,25
+"Neighbourhood averaging (no training, 1 hop)",5,698 [697–699],0.0655 [0.0654–0.0655],0.0275 [0.0274–0.0275],46,17
+"Neighbourhood averaging (no training, 2 hops)",5,430 [429–430],0.0668 [0.0667–0.0668],0.0283 [0.0282–0.0283],76,29
+"Neighbourhood averaging (no training, 4 hops)",5,336 [334–336],0.0688 [0.0688–0.0688],0.0301 [0.0300–0.0301],97,80

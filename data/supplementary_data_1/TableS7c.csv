@@ -1,0 +1,10 @@
+Method,Runs,"Wall time per run, median [max] (s)","Peak memory per run, median [max] (GB)"
+VGAE,90,125.0 [230.6],0.33 [0.67]
+GAE (no probabilistic term),10,90.7 [104.0],0.28 [0.29]
+Graph-only VGAE,10,95.0 [106.2],0.29 [0.29]
+"Neighbourhood averaging (no training, 2 hops)",25,6.8 [7.6],0.44 [0.44]
+"VGAE, 300 epochs (training-length sensitivity)",10,156.2 [159.0],0.52 [0.52]
+k-means,35,8.8 [11.2],0.43 [0.43]
+Cost bins (equal population),1,7.7 [7.7],0.43 [0.43]
+REDCAP,28,192.5 [277.8],5.09 [6.84]
+SKATER,28,82.5 [170.7],5.08 [5.09]

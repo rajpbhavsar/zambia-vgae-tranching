@@ -1,0 +1,4 @@
+Partition (K = 8),Units,wRMSE (USD/kWh),"Total squared error, sum of E_u (people × (USD/kWh)²)",Highest-error units holding 50% of the total,Share of total in the top 1% of units (%),Share of total in the top 10% of units (%)
+Representative VGAE run,440,0.0658,"23,089",19,22.0,70.9
+REDCAP (483 units),483,0.0505,"13,575",35,14.7,59.6
+SKATER (483 units),483,0.0549,"16,060",30,17.3,63.6

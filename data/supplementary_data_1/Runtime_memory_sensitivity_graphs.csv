@@ -1,0 +1,19 @@
+Family,Method,Evaluation graph,Jobs,Configurations included,"Wall time per job, median [max] (s)",Total wall time (min),"Peak working set per job, median [max] (GB)","Training time per epoch, median (s)","Regionalisation call, median (s)"
+Neighbourhood-propagation tranching,VGAE,4-NN,10,Six features; 10 seeds,61.2 [77.5],10.0,0.24 [0.25],0.214,–
+Neighbourhood-propagation tranching,VGAE,16-NN,10,Six features; 10 seeds,159.8 [162.3],26.6,0.41 [0.42],0.902,–
+Neighbourhood-propagation tranching,VGAE,"8-NN, 20 km cap",10,Six features; 10 seeds,88.1 [91.7],14.7,0.39 [0.39],0.416,–
+Neighbourhood-propagation tranching,"Neighbourhood averaging (no training, 1 hop)",4-NN,5,Six features; 5 seeds,6.7 [6.9],0.5,0.44 [0.44],–,–
+Neighbourhood-propagation tranching,"Neighbourhood averaging (no training, 1 hop)",16-NN,5,Six features; 5 seeds,5.2 [5.3],0.4,0.44 [0.44],–,–
+Neighbourhood-propagation tranching,"Neighbourhood averaging (no training, 1 hop)","8-NN, 20 km cap",5,Six features; 5 seeds,5.5 [5.7],0.5,0.44 [0.44],–,–
+Neighbourhood-propagation tranching,"Neighbourhood averaging (no training, 2 hops)",4-NN,5,Six features; 5 seeds,5.6 [6.0],0.5,0.44 [0.44],–,–
+Neighbourhood-propagation tranching,"Neighbourhood averaging (no training, 2 hops)",16-NN,5,Six features; 5 seeds,5.3 [6.0],0.4,0.44 [0.45],–,–
+Neighbourhood-propagation tranching,"Neighbourhood averaging (no training, 2 hops)","8-NN, 20 km cap",5,Six features; 5 seeds,5.3 [5.7],0.4,0.44 [0.44],–,–
+Neighbourhood-propagation tranching,"Neighbourhood averaging (no training, 4 hops)",4-NN,5,Six features; 5 seeds,5.5 [6.4],0.5,0.44 [0.44],–,–
+Neighbourhood-propagation tranching,"Neighbourhood averaging (no training, 4 hops)",16-NN,5,Six features; 5 seeds,4.7 [4.8],0.4,0.44 [0.45],–,–
+Neighbourhood-propagation tranching,"Neighbourhood averaging (no training, 4 hops)","8-NN, 20 km cap",5,Six features; 5 seeds,4.9 [4.9],0.4,0.44 [0.44],–,–
+Contiguity-constrained regionalisation,REDCAP,4-NN,1,"Six features at 1,217 units",41.1 [41.1],0.7,1.27 [1.27],–,40.4
+Contiguity-constrained regionalisation,REDCAP,16-NN,1,Six features at 225 units,210.3 [210.3],3.5,5.19 [5.19],–,209.6
+Contiguity-constrained regionalisation,REDCAP,"8-NN, 20 km cap",1,Six features at 528 units,81.6 [81.6],1.4,2.57 [2.57],–,80.8
+Contiguity-constrained regionalisation,SKATER,4-NN,1,"Six features at 1,217 units",31.1 [31.1],0.5,1.27 [1.27],–,30.2
+Contiguity-constrained regionalisation,SKATER,16-NN,1,Six features at 225 units,92.6 [92.6],1.5,5.17 [5.17],–,91.9
+Contiguity-constrained regionalisation,SKATER,"8-NN, 20 km cap",1,Six features at 528 units,48.8 [48.8],0.8,2.57 [2.57],–,48.1

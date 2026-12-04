@@ -1,0 +1,10 @@
+Diagnostic,Representative VGAE run (440 units),REDCAP (B = 483),SKATER (B = 483)
+Connected units,440,483,483
+Units with at least 30 clusters (eligible for review candidates),120,200,163
+Newly electrified population in units eligible for review candidates (%),83.4,70.3,64.9
+Review candidate nodes (clusters),"5,009","2,465","3,767"
+"Review candidate nodes (% of 20,055)",25.0,12.3,18.8
+Newly electrified population in review candidate nodes (%),6.6,5.1,6.4
+Review candidates with an alternative GEP cost (%),3.5,20.6,18.3
+Squared LCOE error in units where no review candidate can arise (%),25.8,34.2,31.8
+Share of squared LCOE error in the 10% of units with most error (%),70.9,59.6,63.6

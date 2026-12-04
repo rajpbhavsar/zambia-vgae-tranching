@@ -1,0 +1,14 @@
+Metric,VGAE median [min–max],REDCAP,SKATER
+wRMSE (USD/kWh),0.0658 [0.0639–0.0710],0.0505,0.0549
+Pooled within-unit LCOE variance ((USD/kWh)²),0.00433 [0.00408–0.00504],0.00255,0.00302
+W1 (USD/kWh),0.0291 [0.0258–0.0351],0.0187,0.0197
+Between-unit R²,0.426 [0.332–0.459],0.662,0.600
+Threshold error at 0.10 USD/kWh (percentage points),17.5 [10.3–20.2],11.1,10.0
+Median unit extent (km),17.5 [15.4–19.6],39.2,28.8
+Lower population-weighted median unit extent (km),100.9 [74.2–126.4],74.0,64.8
+Share of newly electrified population in the most populous 10% of units,0.645 [0.589–0.671],0.451,0.464
+Singleton units,40 [21–53],2,0
+Units with fewer than 3 clusters,66.5 [38–79],11,7
+Median clusters per unit,13 [11–14],21,17
+Median newly electrified population per unit (people),"2,723 [2,176–3,780]","5,620","4,913"
+Median household equivalents per unit,525 [411–723],"1,069",985

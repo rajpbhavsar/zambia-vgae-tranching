@@ -7,7 +7,8 @@ is separate from, and not overridden by, the MIT code licence in
 ## Approved project code licence
 
 Project-authored code and documentation in this repository (everything
-under `src/`, `scripts/`, `tests/`, and the top-level documentation files)
+under `src/`, `scripts/`, `tests/`, `revision/`, `tests_revision/`, and the
+top-level documentation files)
 is released under the **MIT License** (full text in [LICENSE](LICENSE)).
 The MIT License applies only to this project's authored code and
 documentation -- it does not apply to, and does not override, the data
@@ -39,6 +40,26 @@ rendered figures) are original analytical work of this project, but because
 they descend from the CC BY 4.0 DRE/GEP inputs, the same attribution is
 recommended when reusing them.
 
+## Release v1.1.0 data
+
+Supplementary Data 1 (`data/supplementary_data_1/`, also `Supplementary_Data_1.zip`) and the stored campaign
+outputs attached to release v1.1.0 derive from:
+
+- **World Bank Group, Zambia -- Global Electrification Platform (GEP) V2**: scenario `2_1_0_0_0_0` full results
+  (`zm-2`) and the settlement-cluster polygons (`zm-1`, `Zambia_final_clusters`) of the same dataset, licensed
+  **CC BY 4.0** (ENERGYDATA.INFO dataset `06fac4c5-6dc3-47da-9106-1d6faa9ef3b9`).
+- **World Bank Group, Zambia -- Distributed Renewable Energy (DRE) Atlas** settlements with polygons, licensed
+  **CC BY 4.0** (ENERGYDATA.INFO dataset `0fb15830-22fb-4b58-a869-75b4f1ee3848`).
+
+The licences were checked against the ENERGYDATA.INFO catalogue records of both datasets. No source file and no
+polygon geometry is redistributed. Supplementary Data 1 holds aggregated statistics only. The stored outputs hold
+the analysis-ready per-cluster table (GEP cluster id, centroid coordinates and derived attributes), graphs as id
+pairs with distances, polygon overlaps as id pairs with areas, and model outputs; CC BY 4.0 permits this
+redistribution of derived data with attribution. The attribution line above applies to both. Map layers used by
+the figure code are downloaded by the user (`revision/scripts/fetch_map_layers.py`: geoBoundaries, CC BY 4.0;
+Natural Earth, public domain); the optional GADM file read by `revision/scripts/province_crosswalk.py` may not be
+redistributed and is not included.
+
 ## Natural Earth public-domain assets
 
 `data/external/natural_earth/ne_10m_admin_0_countries.*` are Natural Earth
@@ -65,6 +86,11 @@ This repository's exact-reproduction path begins from the released,
 processed, analysis-ready table (see
 [REPRODUCIBILITY.md](REPRODUCIBILITY.md)), not from these raw files.
 
+The v1.1.0 analysis reads the GEP scenario results, the GEP settlement-cluster
+polygons and the DRE Atlas settlements from user-supplied paths; these files
+are not redistributed either. Their SHA-256 values are given in
+[REPRODUCIBILITY.md](REPRODUCIBILITY.md#source-data-not-redistributed).
+
 ## Separation of code and data licensing
 
 The MIT License in [LICENSE](LICENSE) applies only to this project's
@@ -73,4 +99,5 @@ authored code and documentation. It does not, and cannot, override:
 - the CC BY 4.0 terms on World Bank-derived data described above;
 - the Natural Earth public-domain terms described above;
 - the licences of third-party software dependencies listed in
-  `requirements.txt`, `requirements-dev.txt`, and `requirements-training.txt`.
+  `requirements.txt`, `requirements-dev.txt`, `requirements-training.txt`,
+  and `requirements-revision.txt`.

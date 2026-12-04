@@ -1,0 +1,15 @@
+Family,Method,Evaluation graph,Jobs,Configurations included,"Wall time per job, median [max] (s)",Total wall time (min),"Peak working set per job, median [max] (GB)","Training time per epoch, median (s)","Regionalisation call, median (s)"
+Neighbourhood-propagation tranching,VGAE,8-NN (primary),90,Six features (30 seeds) and 6 feature variants (10 seeds each),125.0 [230.6],196.0,0.33 [0.67],0.559,–
+Neighbourhood-propagation tranching,GAE (no probabilistic term),8-NN (primary),10,Six features; 10 seeds,90.7 [104.0],15.3,0.28 [0.29],0.404,–
+Neighbourhood-propagation tranching,Graph-only VGAE,8-NN (primary),10,No features (graph only); 10 seeds,95.0 [106.2],15.1,0.29 [0.29],0.380,–
+Neighbourhood-propagation tranching,"Neighbourhood averaging (no training, 1 hop)",8-NN (primary),5,Six features; 5 seeds,8.2 [8.3],0.6,0.43 [0.44],–,–
+Neighbourhood-propagation tranching,"Neighbourhood averaging (no training, 2 hops)",8-NN (primary),25,Six features (5 seeds) and 4 feature variants (5 seeds each),6.8 [7.6],2.8,0.44 [0.44],–,–
+Neighbourhood-propagation tranching,"Neighbourhood averaging (no training, 4 hops)",8-NN (primary),5,Six features; 5 seeds,7.0 [7.5],0.6,0.44 [0.44],–,–
+Neighbourhood-propagation tranching,"VGAE, 300 epochs (training-length sensitivity)",8-NN (primary),10,"Six features, 300 epochs; 10 seeds",156.2 [159.0],26.0,0.52 [0.52],0.428,–
+Non-spatial grouping,k-means,8-NN (primary),35,Six features (5 seeds) and 6 feature variants (5 seeds each),8.8 [11.2],5.3,0.43 [0.43],–,–
+Non-spatial grouping,Cost bins (equal population),8-NN (primary),1,LCOE only; deterministic,7.7 [7.7],0.1,0.43 [0.43],–,–
+Non-spatial grouping,Cost bins (equal count),8-NN (primary),1,LCOE only; deterministic,9.4 [9.4],0.2,0.43 [0.43],–,–
+Contiguity-constrained regionalisation,REDCAP,8-NN (primary),28,"Six features at 22 budgets (254–5,713 units); 6 feature variants at their matched budgets",192.5 [277.8],90.8,5.09 [6.84],–,186.4
+Contiguity-constrained regionalisation,SKATER,8-NN (primary),28,"Six features at 22 budgets (254–5,713 units); 6 feature variants at their matched budgets",82.5 [170.7],41.1,5.08 [5.09],–,79.5
+Diagnostic controls,Location only (k-means on projected coordinates),8-NN (primary),5,"Projected x, y; 5 seeds",2.7 [2.8],0.2,0.44 [0.44],–,–
+Diagnostic controls,Random grouping,8-NN (primary),5,None; 5 seeds,6.3 [6.9],0.5,0.44 [0.44],–,–

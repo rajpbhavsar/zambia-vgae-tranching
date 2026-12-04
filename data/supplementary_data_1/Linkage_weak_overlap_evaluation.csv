@@ -1,0 +1,4 @@
+Clusters excluded from the evaluation,wRMSE: VGAE median,wRMSE: REDCAP,wRMSE: SKATER,W1: VGAE median,W1: REDCAP,W1: SKATER,VGAE seeds better than REDCAP / SKATER (wRMSE; W1)
+"None (all 20,055 clusters in the analysis)",0.06580,0.05048,0.05491,0.02908,0.01868,0.01975,0 / 0; 0 / 0
+A (163 clusters),0.06574,0.05047,0.05489,0.02905,0.01867,0.01975,0 / 0; 0 / 0
+B (537 clusters; A or B),0.06557,0.05032,0.05470,0.02894,0.01861,0.01964,0 / 0; 0 / 0

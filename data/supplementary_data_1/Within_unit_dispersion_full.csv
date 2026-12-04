@@ -1,0 +1,5 @@
+Partition,Pooled within-unit variance ((USD/kWh)²),Pooled within-unit SD = wRMSE (USD/kWh),Residual share (1 − R²),"Unit SD, population-weighted median (USD/kWh)","Unit SD, population-weighted 90th percentile (USD/kWh)","Unit SD, unweighted median (USD/kWh)",Largest unit SD (USD/kWh),Newly electrified population in zero-variance units (%)
+"VGAE, 30 seeds (382–543 units)",0.00433 [0.00408–0.00504],0.0658,0.574,0.0644,0.0833,0.0489,0.1113,0.30
+Representative VGAE run (440 units),0.00433,0.0658,0.575,0.0626,0.0852,0.0497,0.1153,0.24
+REDCAP (B = 483),0.00255,0.0505,0.338,0.0476,0.0717,0.0359,0.1101,0.03
+SKATER (B = 483),0.00302,0.0549,0.400,0.0532,0.0763,0.0382,0.1060,0.00

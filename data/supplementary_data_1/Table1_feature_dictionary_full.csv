@@ -1,0 +1,11 @@
+Variable,Source field,Unit / year,Transform,Role,Clusters in the analysis: missing; range
+Feature 1: Size,GEP `Pop2020`,"people, 2020",log1p → z,exogenous input,"0; 1.223–144,627"
+Feature 2: Demand tier (encoded input),"Derived from demand intensity (next row): 1 if above 400 kWh/person/yr (urban tier), else 0",binary indicator; scenario,0/1 (urban = 1); not standardised,scenario input,"0; 0–1 (596 urban = 1; 19,459 rural = 0)"
+Demand intensity (source of feature 2; not itself a feature),`EnergyPerSettlement{step}` / `NewConnections{step}`,kWh/person/yr; scenario tier,"none (two OnSSET tier values: 163.9 rural, 610.8 urban)",OnSSET scenario demand tier,0; 163.9–610.8
+Feature 3: Solar resource,DRE `pv_value` (Solargis PVOUT) of the largest-overlap DRE polygon,"kWh/kWp/day, long-term average",z,exogenous (external),0; 4.081–4.792
+Feature 4: MV distance,GEP `CurrentMVLineDist`,"km, GEP base data",log1p → z,exogenous input,0; 0–152.5
+Feature 5: LCOE,`MinimumOverallLCOE{step}`,USD/kWh; 11-year or 6-year horizon (by cohort),z,OnSSET output,0; 0.03943–0.3506
+Feature 6: Investment intensity,`InvestmentCost{step}` / `NewConnections{step}`,"USD per newly electrified person, step-start capex",log → z,OnSSET output,0; 132.7–879
+Weight (not a feature): newly electrified population,GEP `NewConnections{step}` at the first-electrification step (people); 0 if already electrified,people; step,set to 0 if already electrified,analysis weight,"0; 1.355–178,959"
+Cohort,Electrified by 2020 if `ElecStart`==1; 2025 cohort if `ElecStatusIn2025`==1; else 2030 cohort,-; -,rule,OnSSET prioritisation output,0; 2025 or 2030 cohort
+LCOE horizon,OnSSET project life = 2030 - step_start + 1,years; -,rule,metadata,0; 6–11

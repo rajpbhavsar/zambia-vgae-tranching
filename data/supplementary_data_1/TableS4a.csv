@@ -1,0 +1,15 @@
+Setting,Comparator units (B),wRMSE: VGAE median [min–max],wRMSE: REDCAP,wRMSE: SKATER,W1: VGAE median [min–max],W1: REDCAP,W1: SKATER
+K = 4,254,0.0738 [0.0672–0.0774],0.0570,0.0627,0.0387 [0.0304–0.0445],0.0226,0.0259
+K = 6,371,0.0693 [0.0646–0.0741],0.0536,0.0591,0.0335 [0.0273–0.0388],0.0206,0.0228
+K = 8,483,0.0658 [0.0639–0.0710],0.0505,0.0549,0.0291 [0.0258–0.0351],0.0187,0.0197
+K = 12,660,0.0626 [0.0602–0.0648],0.0453,0.0502,0.0259 [0.0236–0.0281],0.0150,0.0171
+K = 16,800,0.0607 [0.0588–0.0625],0.0424,0.0461,0.0243 [0.0222–0.0263],0.0127,0.0144
+"K = 8, graph: k = 4 nearest neighbours",1217,0.0576 (median of 10 runs),0.0479,0.0499,–,–,–
+"K = 8, graph: k = 16 nearest neighbours",225,0.0699 (median of 10 runs),0.0494,0.0569,–,–,–
+"K = 8, graph: k = 8 with 20 km edge cap",528,0.0642 (median of 10 runs),0.0498,0.0552,–,–,–
+"K = 8, features: five features (LCOE omitted)",458,0.0686 (median of 10 runs),0.0578,0.0618,–,–,–
+"K = 8, features: four exogenous features (no OnSSET outputs)",379,0.0697 (median of 10 runs),0.0575,0.0615,–,–,–
+"K = 8, features: demand tier omitted",485,0.0652 (median of 10 runs),0.0509,0.0554,–,–,–
+"K = 8, features: demand tier z-scored",490,0.0629 (median of 10 runs),0.0403,0.0462,–,–,–
+"K = 8, features: GHI instead of PVOUT",493,0.0651 (median of 10 runs),0.0488,0.0546,–,–,–
+"K = 8, features: solar resource omitted",744,0.0596 (median of 10 runs),0.0430,0.0468,–,–,–

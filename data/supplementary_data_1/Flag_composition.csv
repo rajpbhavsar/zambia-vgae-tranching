@@ -1,0 +1,23 @@
+Partition,GEP technology of the review candidate,Unit-dominant technology,Review candidate nodes (clusters),Newly electrified population (people),With an alternative GEP cost
+Representative VGAE run,Stand-alone PV,Grid,"3,825","139,255",0
+Representative VGAE run,PV mini-grid,Grid,"1,004","198,167",0
+Representative VGAE run,Stand-alone PV,PV mini-grid,165,"8,102",165
+Representative VGAE run,Grid,PV mini-grid,5,530,5
+Representative VGAE run,Hydro mini-grid,Grid,5,"2,246",0
+Representative VGAE run,Hydro mini-grid,PV mini-grid,5,"2,073",5
+REDCAP,Stand-alone PV,Grid,"1,212","49,288",0
+REDCAP,PV mini-grid,Grid,742,"167,731",0
+REDCAP,Stand-alone PV,PV mini-grid,270,"12,301",270
+REDCAP,Grid,Stand-alone PV,103,"11,120",103
+REDCAP,PV mini-grid,Stand-alone PV,90,"12,401",90
+REDCAP,Grid,PV mini-grid,35,"14,306",35
+REDCAP,Hydro mini-grid,PV mini-grid,9,"3,890",9
+REDCAP,Hydro mini-grid,Grid,4,"2,030",0
+SKATER,Stand-alone PV,Grid,"2,164","94,012",0
+SKATER,PV mini-grid,Grid,905,"174,400",0
+SKATER,Stand-alone PV,PV mini-grid,521,"26,333",521
+SKATER,Grid,PV mini-grid,114,"31,656",114
+SKATER,PV mini-grid,Stand-alone PV,31,"5,065",31
+SKATER,Grid,Stand-alone PV,16,"1,317",16
+SKATER,Hydro mini-grid,Grid,10,"4,303",0
+SKATER,Hydro mini-grid,PV mini-grid,6,"2,533",6

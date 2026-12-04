@@ -1,0 +1,5 @@
+K,Comparator units (B),Fewest VGAE units (30 seeds),Best VGAE seed,REDCAP,SKATER,Comparator better than every VGAE seed (REDCAP / SKATER)
+6,254,279,0.0646,0.0570,0.0627,yes / yes
+8,379,382,0.0639,0.0534,0.0588,yes / yes
+12,500,567,0.0602,0.0501,0.0545,yes / yes
+16,698,723,0.0588,0.0446,0.0492,yes / yes

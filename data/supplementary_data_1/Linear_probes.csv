@@ -1,0 +1,13 @@
+Representation,Seeds,"Own cluster LCOE: linear probe R², median [min–max]","Neighbourhood-mean LCOE: linear probe R², median [min–max]"
+"VGAE, 150 epochs",30,0.42 [0.37–0.45],0.88 [0.77–0.93]
+"VGAE, 300 epochs",10,0.36 [0.34–0.39],0.75 [0.72–0.81]
+GAE (no probabilistic term),10,0.42 [0.36–0.44],0.88 [0.76–0.91]
+Graph-only VGAE,10,0.00 [0.00–0.01],0.01 [0.01–0.03]
+"VGAE, five features without LCOE",10,0.39 [0.36–0.40],0.81 [0.76–0.84]
+"VGAE, four exogenous features",10,0.40 [0.38–0.41],0.83 [0.80–0.85]
+"Neighbourhood averaging (no training, 1 hop; 6 dimensions)",deterministic,0.45,1.00
+"Neighbourhood averaging (no training, 2 hops; 6 dimensions)",deterministic,0.46,0.96
+"Neighbourhood averaging (no training, 4 hops; 6 dimensions)",deterministic,0.40,0.92
+Six input features (6 dimensions),deterministic,1.00,0.47
+Projected coordinates (2 dimensions),deterministic,0.03,0.07
+"Random Gaussian (8 dimensions, null)",1 draw,-0.00,-0.00

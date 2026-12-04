@@ -1,0 +1,6 @@
+K,Comparator units (B),Review candidates: VGAE median [IQR; min–max],Review candidates: REDCAP,Review candidates: SKATER,Newly electrified population in review candidate nodes (%): VGAE,Newly electrified population in review candidate nodes (%): REDCAP,Newly electrified population in review candidate nodes (%): SKATER,Review candidates with an alternative GEP cost (%): VGAE,Review candidates with an alternative GEP cost (%): REDCAP,Review candidates with an alternative GEP cost (%): SKATER
+4,254,"7,604.5 [6,666.5–8,253.2; 5,262–8,727]","3,415","5,028",10.7 [8.5–12.1; 6.7–13.3],6.9,7.5,1.5 [1.1–2.3; 0.1–9.0],15.3,7.3
+6,371,"5,897.5 [5,561.2–6,609; 4,308–7,833]","2,963","4,693",7.8 [7.3–9.5; 5.3–11.3],5.9,7.1,3.1 [1.9–4.7; 0.0–9.7],20.4,12.9
+8,483,"4,992.5 [4,615–5,202.2; 3,673–6,124]","2,465","3,767",6.6 [6.2–7.3; 5.5–8.9],5.1,6.4,7.4 [4.8–10.1; 0.9–21.5],20.6,18.3
+12,660,"4,146.5 [3,889.2–4,475.5; 3,474–5,280]","1,959","2,921",5.7 [5.2–6.3; 4.1–6.9],4.4,5.1,10.0 [7.4–15.5; 3.4–21.6],23.3,26.6
+16,800,"3,812 [3,537.5–3,995.5; 3,306–4,648]","1,617","1,802",5.2 [4.5–5.4; 4.0–6.5],3.7,3.6,13.6 [7.9–16.6; 4.8–22.7],26.0,26.1

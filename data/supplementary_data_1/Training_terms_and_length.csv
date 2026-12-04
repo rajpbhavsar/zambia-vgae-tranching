@@ -1,0 +1,7 @@
+Quantity,Value,Scope,Status
+"Share of the probabilistic term in total training loss at epoch 150, VGAE",0.13% median [0.11–0.14%]; GAE has no such term (0%),30 VGAE and 10 GAE seeds,Experiment result
+Paired 150 vs 300 epochs: in-sample inner-product AUC higher at 300 epochs,10 of 10 seeds,"Seeds 0–9, K = 8",Exploratory diagnostic
+Paired 150 vs 300 epochs: unit wRMSE higher (worse) at 300 epochs,6 of 10 seeds,"Seeds 0–9, K = 8",Exploratory diagnostic
+Paired 150 vs 300 epochs: unit W1 higher (worse) at 300 epochs,8 of 10 seeds,"Seeds 0–9, K = 8",Exploratory diagnostic
+Paired 150 vs 300 epochs: unit η² of LCOE lower at 300 epochs,8 of 10 seeds,"Seeds 0–9, K = 8",Exploratory diagnostic
+Seed-median direction of the per-metric comparisons with REDCAP and SKATER unchanged at 300 epochs,74 of 74,K = 8; comparators at 483 (150 epochs) and 456 units (300 epochs),Experiment result

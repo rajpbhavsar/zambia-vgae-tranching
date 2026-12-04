@@ -1,0 +1,9 @@
+Diagnostic (K = 8),Representative VGAE run,"VGAE, 30 seeds: median [IQR; min–max]",REDCAP,SKATER
+Units with at least 30 clusters (size threshold of the review candidate rule),120,–,200,163
+Units containing at least one review candidate,97,–,120,108
+Review candidate nodes (clusters),"5,009","4,992.5 [4,615–5,202.2; 3,673–6,124]","2,465","3,767"
+Newly electrified population in review candidate nodes (people),"350,372",–,"273,067","339,620"
+Newly electrified population in review candidate nodes (% of total),6.6,6.6 [6.2–7.3; 5.5–8.9],5.1,6.4
+Review candidates with an alternative GEP cost for the unit-dominant technology: count (% of review candidates),175 (3.5),7.4 [4.8–10.1; 0.9–21.5] (% of review candidates),507 (20.6),688 (18.3)
+"Alternative-cost difference where available: unit-dominant technology LCOE minus GEP-chosen LCOE, median [min–max] (USD/kWh)",0.1130 [0.00029–5.2913],–,0.0655 [0.00004–6.7817],0.0797 [0.00014–6.7817]
+Review candidates whose alternative cost is below the GEP-chosen LCOE,0,–,0,0

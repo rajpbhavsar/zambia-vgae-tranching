@@ -1,7 +1,9 @@
 # Reproducibility
 
-This document describes exactly what release `v1.0.0` regenerates, what it
-consumes as frozen input, and why.
+The sections up to [Release v1.1.0](#release-v110) describe exactly what the
+v1.0.0 analysis (`src/`, `scripts/`, `tests/`) regenerates, what it consumes
+as frozen input, and why; these files are unchanged in v1.1.0. The final
+section describes the analysis of release v1.1.0 (`revision/`).
 
 ## What is frozen vs. what is regenerated
 
@@ -130,7 +132,7 @@ the tests):
 python scripts/verify_checksums.py
 python scripts/reproduce_paper_results.py
 python scripts/validate_release.py
-python -m pytest -q
+python -m pytest -q tests
 ```
 
 ## Tested environment
@@ -165,3 +167,122 @@ construction is performed during exact reproduction.
 - **`geopandas`/`pyogrio` or `fiona` fails to import.** These are required
   only for figures that render the Zambia country-boundary basemap outline;
   see `requirements.txt` for the tested geospatial stack.
+
+## Release v1.1.0
+
+This section covers the analysis of release v1.1.0: the code in `revision/` and `tests_revision/`, Supplementary
+Data 1 in `data/supplementary_data_1/`, and the stored campaign outputs attached to the release as
+`zambia-vgae-tranching-v1.1.0-campaign-outputs.zip` (extract it in the repository root to create `outputs/`; its
+`README.md` describes every folder).
+
+### Levels of reproduction
+
+1. **Checking the released numbers against the stored outputs** (no source data needed). Every value in the
+   printed tables and in Supplementary Data 1 is computed from the stored outputs: the analysis-ready dataset
+   (`outputs/data/fq2_nodes.parquet`), the stored graphs, and for each of the 339 runs its specification, seed,
+   method assignments (`partitions.parquet`), stored representation (`embedding_mu.npy`, neural runs) and metrics.
+   Partitions and representations can be re-evaluated without retraining.
+2. **Rerunning the post-run analysis** on the stored outputs. The scripts listed under "Post-run analysis" below
+   read the campaign and the time-stamped result folders under `outputs/stage4_2/analysis/` named in the scripts,
+   and write new, time-stamped folders whose files can be compared with the stored ones. Scripts that need cluster
+   coordinates or new capacities also read the GEP scenario file (`ZVR_GEP_CSV`).
+3. **Full reproduction** from the source files: data build, graphs and the 339-run experiment campaign (about 7.6
+   hours of total run time on one CPU machine). Training is seeded and deterministic algorithms are enforced; at the
+   end of the campaign the first VGAE run was repeated and gave byte-identical outputs (`SENTINEL.json`).
+   Bit-identical results on other hardware, operating systems or library versions are not guaranteed.
+
+### Source data (not redistributed)
+
+The code reads the source files from environment variables (`revision/config.py`). The files used are identified
+by their SHA-256.
+
+| Variable | Dataset | File | SHA-256 |
+|---|---|---|---|
+| `ZVR_GEP_CSV` | GEP v2 Zambia, scenario `2_1_0_0_0_0`, full results (World Bank Group) | `zm-2-2_1_0_0_0_0.csv` (382,978,881 bytes) | `2beb512c951d46ed55e2b3eeb36458f54f72a33c5ae39d3de5ecc2e4008b0434` |
+| `ZVR_GEP_POLYGONS` | GEP v2 Zambia settlement-cluster polygons (same dataset; cluster ids identical to the scenario file) | `Zambia_final_clusters.shp` with `.dbf`, `.shx`, `.prj` | `.shp`: `256ae4551b06ea4f5f5fa3dfbb9f8d6084b2508a2045c1dd1942b6005b3b8bf2` |
+| `ZVR_DRE_CSV` | Zambia DRE Atlas settlements with polygons (World Bank Group), 24,552 rows | settlements CSV export | `fccaf15a0f4ab6a877557a8ac9f9af0190d2d612778eaa26bc20e095dbfbab21` |
+| `ZVR_OUT` | Output root (default `outputs/`, git-ignored) | | |
+
+Both datasets are published on ENERGYDATA.INFO under CC BY 4.0: GEP v2 Zambia
+(https://energydata.info/dataset/06fac4c5-6dc3-47da-9106-1d6faa9ef3b9) and the Zambia DRE Atlas
+(https://energydata.info/dataset/0fb15830-22fb-4b58-a869-75b4f1ee3848). Map layers for the figures are downloaded
+and hash-recorded by `revision/scripts/fetch_map_layers.py` (geoBoundaries gbOpen ZMB ADM1/ADM2, CC BY 4.0; Natural
+Earth populated places, public domain) into `outputs/external_layers/`. `revision/scripts/province_crosswalk.py`
+needs a user-supplied GADM 4.1 file, which may not be redistributed and is not included.
+
+### Environment
+
+Python 3.13.3 on Windows 11, CPU only; packages pinned in `requirements-revision.txt` (PyTorch CPU build). The
+package versions of the campaign are also recorded in `outputs/matrix_runs/R1-matrix/CAMPAIGN.json`.
+
+### Pipeline
+
+Run from the repository root with the variables above set. Every step writes a new, write-once folder under
+`ZVR_OUT`.
+
+| Step | Command (all scripts in `revision/scripts/`) |
+|---|---|
+| Data build | `build_data.py` |
+| Feature checks, graphs | `feature_checks.py`; `graph_spec.py` |
+| Source consistency | `p0_source_consistency.py` |
+| Preflight checks | `preflight_neural.py`; `preflight_regionalisation.py`; `preflight_threads.py`; `convergence_s9.py` (training-length check) |
+| Experiment campaign | `experiment_matrix.py`; `run_matrix.py --run-id R1-matrix --dry-run`, then `run_matrix.py --run-id R1-matrix --phase all --approval "<who, date>"` (the flag records who authorised the run and when) |
+| Gates and results | `campaign_gate.py R1-matrix --phase all`; `analyse_campaign.py R1-matrix` |
+| Post-run analysis | `audit_r1.py` (independent recomputation and audit tables), `evidence_s7.py`, `diagnosis_vgae.py`, `stage10_checks.py`, `stage11_checks.py`, `stage12_adjacency_sensitivity.py`, `stage12b_connectivity_floor.py`, `variance_reporting.py`, `validate_cohort_metrics.py` |
+| Analysis tables | `manuscript_tables.py` |
+| Figures | `fetch_map_layers.py --layer <name>`; `publication_figures.py`; `figure_crosscheck.py` (checks every plotted value against its source table) |
+| Provenance | `record_provenance.py` |
+
+`R1-matrix` is the identifier of the campaign and appears in folder names. The design parameters (features,
+graphs, K, seed counts, budgets and metrics) were fixed before the campaign in an analysis protocol and two
+amendments, which code comments cite by section (for example "PROTOCOL §6", "amendment 01 §4"). These planning
+documents are not part of the repository; the parameters themselves are in `revision/config.py` and
+`revision/design.py`.
+
+**Seeds and determinism.** `MASTER_SEED = 20261103` (`revision/config.py`); per-configuration seed lists are
+derived by `revision/protocol_seeds.py` and listed in `outputs/seed_lists.md` and
+`outputs/matrix/experiment_matrix.csv`. The neural runs seed Python, NumPy and PyTorch and enable
+`torch.use_deterministic_algorithms(True)`; REDCAP and SKATER use pygeoda with `random_seed=123456789` and one
+thread. The representative VGAE run is `neural__vgae__R6__primary_union8__vgae_R624` (seed index 24, seed
+539578909; 440 connected planning units at K = 8).
+
+**Reference, sensitivity and exploratory analyses.** The reference configuration is the VGAE with six features on
+the union 8-nearest-neighbour graph (30 seeds). Feature variants, alternative graphs, other values of K, downstream
+seeds and the 300-epoch runs are sensitivity analyses; location-only and random grouping are diagnostic controls,
+not bounds. Quantities marked "exploratory" in the post-run outputs are not used as reported results.
+
+### Tables and Supplementary Data 1
+
+Every printed table panel of the article and its Supplementary Information is in `data/supplementary_data_1/` as a
+CSV, with its caption, columns and notes in the folder's `README.md` (the data dictionary), together with the
+unprinted per-run results of the 339 runs and the sensitivity, robustness and diagnostic results. The values come
+from the stored outputs through the analysis scripts above; the scripts that only typeset the tables and arrange
+the CSV files are not included. `MANIFEST_sha256.csv` lists the size and SHA-256 of every file, and
+`Supplementary_Data_1.zip` on the release page holds the same files in a folder `Supplementary_Data_1/`.
+
+### Tests
+
+```bash
+python -m pytest tests_revision
+```
+
+Unit tests run on small synthetic data. Tests that need the source files or the stored outputs are skipped unless
+`ZVR_GEP_CSV` and `ZVR_OUT` are set; the end-to-end toy campaign runs only with `ZVR_SLOW=1`. The figure-layout
+test needs matplotlib.
+
+### Code provenance
+
+The 339 runs were executed from one code version, commit `0c08a667c12aa0ce4036e591626a1c287ee404ba` of the
+authors' development repository, whose commit and code hash are recorded in every run record. Of the 41 files of
+`revision/` and `tests_revision/` present at that commit, 27 are released byte-identical and 14 differ from it only
+in comments and docstrings (their syntax trees, with docstrings removed, are identical). The post-run analysis,
+table and figure code was written after the campaign; it reads the stored outputs and changes none of them. The
+development history is not published, and the recorded code hash covers files of the development repository that
+are not released, so it cannot be recomputed from this repository.
+
+### Use of AI tools
+
+The v1.1.0 analysis code (`revision/`, `tests_revision/`) was written with the AI coding assistant Claude Code
+(Anthropic) under the authors' direction, and the release documentation was prepared with the same assistant.
+Outputs of the code are checked by automated tests and by independent recomputation scripts
+(`revision/analysis/independent.py`, `revision/scripts/audit_r1.py`, `revision/scripts/figure_crosscheck.py`).
