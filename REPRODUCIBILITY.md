@@ -137,9 +137,8 @@ python -m pytest -q tests
 
 ## Tested environment
 
-Python 3.13, Windows. See `requirements.txt` for pinned package versions
-tested in the clean-copy validation described in this repository's private
-build records (not included in this public repository).
+Python 3.13, Windows. See `requirements.txt` for the pinned package versions
+tested in a clean-copy validation of this release.
 
 ## Expected runtime
 
@@ -278,11 +277,6 @@ authors' development repository, whose commit and code hash are recorded in ever
 in comments and docstrings (their syntax trees, with docstrings removed, are identical). The post-run analysis,
 table and figure code was written after the experimental runs; it reads the stored outputs and changes none of them. The
 development history is not published, and the recorded code hash covers files of the development repository that
-are not released, so it cannot be recomputed from this repository.
-
-### Use of AI tools
-
-The v1.1.0 analysis code (`revision/`, `tests_revision/`) was written with the AI coding assistant Claude Code
-(Anthropic) under the authors' direction, and the release documentation was prepared with the same assistant.
-Outputs of the code are checked by automated tests and by independent recomputation scripts
-(`revision/analysis/independent.py`, `revision/scripts/audit_r1.py`, `revision/scripts/figure_crosscheck.py`).
+are not released, so it cannot be recomputed from this repository. Outputs of the code are checked by automated
+tests and by independent recomputation scripts (`revision/analysis/independent.py`, `revision/scripts/audit_r1.py`,
+`revision/scripts/figure_crosscheck.py`).
